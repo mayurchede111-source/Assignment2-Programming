@@ -1,8 +1,8 @@
-Name = "Mayur Chede"
-Age = 20
+Name = ("Enter your name:")
+name =input()
 
-print("Hello",Name,"you will turn",Age + 1,"next year.")
+print("Enter your age:")
+age= int(input())
 
-
-a =input("Enter a number: ")
-print(type(a))
+print("Hello",name)
+print("You will turn",age +1,"next year")
